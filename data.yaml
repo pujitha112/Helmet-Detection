@@ -1,0 +1,8 @@
+# Created by prepare_dataset.py (paths are relative to this file's folder)
+path: datasets/hardhat
+train: images/train
+val: images/val
+test: images/test
+names:
+  0: helmet
+  1: no-helmet
